@@ -1,6 +1,6 @@
 cask "markdown-better-view" do
-  version "1.0.9"
-  sha256 "75f6e74447fa1fc0dad3798e65ab5893fade2ca8586eb11aab499010d0824d24"
+  version "1.0.10"
+  sha256 "d7b247b556de2826925775768880c5f5582fb4ad275aec7c36f40b9ffe4d3e5d"
 
   url "https://github.com/MarkdownBetterView/releases/releases/download/v#{version}/MarkdownBetterView-#{version}.dmg",
       verified: "github.com/MarkdownBetterView/releases/"
